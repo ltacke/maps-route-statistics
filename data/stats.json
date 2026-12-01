@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-01T07:00:49+00:00",
+  "last_updated": "2026-12-01T07:05:25+00:00",
   "routes": {
     "outbound": {
       "latest": {
-        "timestamp_utc": "2026-12-01T07:00:49+00:00",
-        "duration_seconds": 2155,
-        "static_duration_seconds": 2132,
+        "timestamp_utc": "2026-12-01T07:05:25+00:00",
+        "duration_seconds": 2109,
+        "static_duration_seconds": 2114,
         "origin_lat": 48.7816677,
         "origin_lng": 9.1623606,
         "destination_lat": 48.6559123,
@@ -177,10 +177,10 @@
               "count": 21
             },
             "05": {
-              "avg": 1925,
+              "avg": 1934,
               "min": 1604,
               "max": 2403,
-              "count": 20
+              "count": 21
             },
             "10": {
               "avg": 1914,
